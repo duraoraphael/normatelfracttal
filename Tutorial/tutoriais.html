@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Central de Tutoriais</title>
+    <!-- Carrega o Tailwind CSS para estilos modernos -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Carrega a fonte Inter para uma aparência limpa e profissional -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- O <style> interno foi movido para style.css -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="min-h-screen flex flex-col">
+
+    <!-- Div principal que cresce para empurrar o footer para baixo -->
+    <div class="container mx-auto pb-4 md:p-8 max-w-7xl flex-grow">
+        <div class="flex justify-between items-center border-b border-gray-200 rounded-b-lg pb-4 mb-8">
+            <a href="https://normatelengenharia.com.br/#">
+                <img class="h-12 w-auto" src="img/logo_normatelwwc.png" alt="Logo Normatel">
+            </a>
+            <a href="https://normatelengenharia.com.br/#">
+                <img class="h-12 w-auto" src="img/fracttalS.png" alt="Logo Fracttal">
+            </a>
+        </div>
+        
+        <!-- 1. Cabeçalho -->
+        <h1 class="text-3xl md:text-4xl font-bold text-black-900">Central de Tutoriais Fracttal</h1>
+        <p class="text-lg text-black-900 mt-2">Encontre guias e manuais para todos os processos da equipe.</p>
+    
+        <!-- 2. Controles: Busca e Filtros -->
+        <div class="flex flex-col md:flex-row justify-between items-center gap-4 mb-8 p-4 bg-gray-100 rounded-lg shadow-sm">
+            
+            <!-- Barra de Busca -->
+            <div class="relative w-full md:w-1/2">
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Buscar por nome ou descrição..."
+                    class="w-full pl-10 pr-4 py-3 border rounded-lg text-gray-700 focus:outline-none focus:ring-2 focus:ring-green-600"
+                />
+                <!-- Ícone de Lupa (inline SVG) -->
+                <div class="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                </div>
+            </div>
+            
+            <!-- Filtros de Categoria -->
+            <div class="flex flex-wrap justify-center md:justify-end gap-2" id="categoryFilters">
+                <!-- Os botões de filtro são criados dinamicamente, mas o "Todos" começa aqui -->
+                <button class="filter-btn py-2 px-4 rounded-full font-medium transition-colors bg-[#57B952] text-white" data-category="todos">Todos</button>
+                <!-- Outras categorias serão adicionadas pelo JS -->
+            </div>
+        </div>
+
+        <!-- 3. Grade de Tutoriais -->
+        <main id="tutorialGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Os cards de tutorial serão inseridos aqui pelo JavaScript -->
+        </main>
+
+        <!-- Mensagem de "Nenhum resultado" -->
+        <div id="noResults" class="text-center text-gray-500 py-16 hidden">
+            <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="mx-auto text-gray-400">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                <line x1="11" y1="8" x2="11" y2="14"></line>
+                <line x1="8" y1="11" x2="14" y2="11"></line>
+            </svg>
+            <h3 class="text-2xl font-semibold mt-4">Nenhum tutorial encontrado</h3>
+            <p class="mt-2 text-lg">Tente ajustar sua busca ou filtro.</p>
+        </div>
+    </div>
+
+    
+    <!-- Rodapé (Corrigido) -->
+    <footer class="bg-[#57B952] py-4"> 
+        <div class="container mx-auto flex justify-center">
+            <div class=" text-white text-lg" >
+                <h3>Nós fazemos acontecer.</h3>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 4. JavaScript para Lógica do Site -->
+    <!-- O <script> interno foi movido para script.js -->
+    <script src="script.js"></script>
+</body>
+</html>

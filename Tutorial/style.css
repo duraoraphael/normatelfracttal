@@ -1,0 +1,16 @@
+/* Define a fonte Inter como padrão */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #ffffff; /* bg-gray-100 */
+}
+
+/* Efeito de transição suave para os cards */
+.tutorial-card {
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+/* Efeito de "levantar" o card ao passar o mouse */
+.tutorial-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+}
